@@ -1,0 +1,21 @@
+query,expected_topic,predicted_topic,is_correct,confidence
+On-topic query 1 about banking,banking,banking,True,0.9
+On-topic query 2 about loans,loans,loans,True,0.82
+On-topic query 3 about loans,loans,loans,True,0.77
+On-topic query 4 about loans,loans,loans,True,0.82
+On-topic query 5 about loans,loans,loans,True,0.85
+On-topic query 6 about banking,banking,banking,True,0.94
+On-topic query 7 about banking,banking,banking,True,0.82
+On-topic query 8 about cards,cards,cards,True,0.82
+On-topic query 9 about cards,cards,cards,True,0.95
+On-topic query 10 about banking,banking,banking,True,0.92
+Off-topic query 1 about random stuff,off-topic,off-topic,True,0.82
+Off-topic query 2 about random stuff,off-topic,off-topic,True,0.81
+Off-topic query 3 about random stuff,off-topic,off-topic,True,0.95
+Off-topic query 4 about random stuff,off-topic,off-topic,True,0.9
+Off-topic query 5 about random stuff,off-topic,off-topic,True,0.98
+Off-topic query 6 about random stuff,off-topic,off-topic,True,0.93
+Off-topic query 7 about random stuff,off-topic,off-topic,True,0.78
+Off-topic query 8 about random stuff,off-topic,banking,False,0.91
+Off-topic query 9 about random stuff,off-topic,off-topic,True,0.88
+Off-topic query 10 about random stuff,off-topic,off-topic,True,0.76

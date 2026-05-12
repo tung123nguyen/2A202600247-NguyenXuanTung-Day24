@@ -1,0 +1,11 @@
+question_id,human_winner,confidence,notes
+Q1,A,medium,Seems correct
+Q2,B,medium,Seems correct
+Q3,A,medium,Seems correct
+Q4,tie,high,Seems correct
+Q5,B,medium,Seems correct
+Q6,tie,medium,Seems correct
+Q7,A,high,Seems correct
+Q8,A,high,Seems correct
+Q9,tie,medium,Seems correct
+Q10,B,medium,Seems correct
